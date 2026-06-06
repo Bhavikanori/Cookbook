@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><%= recipe.name %></title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:
+    radial-gradient(circle at 25px 25px,#fff5ef 2%,transparent 0),
+    radial-gradient(circle at 75px 75px,#fff5ef 2%,transparent 0),
+    #fde9dd;
+    background-size:100px 100px;
+}
+
+.container{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#3d2b1f;
+    margin-bottom:20px;
+}
+
+.recipe-image{
+    width:100%;
+    max-height:450px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.section{
+    margin-top:25px;
+    background:#fff8f4;
+    padding:20px;
+    border-radius:12px;
+}
+
+.section h2{
+    color:#ff715c;
+    margin-bottom:10px;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#ff8c7a;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><%= recipe.name %></h1>
+
+<img
+class="recipe-image"
+src="/images/<%= recipe.image %>"
+alt="<%= recipe.name %>"
+
+>
+
+<div class="section">
+
+<h2>🥕 Ingredients</h2>
+
+<p><%= recipe.ingredients %></p>
+
+</div>
+
+<div class="section">
+
+<h2>👨‍🍳 Instructions</h2>
+
+<p><%= recipe.instructions %></p>
+
+</div>
+
+<a href="/" class="back-btn">
+← Back To Home
+</a>
+
+</div>
+
+</body>
+</html>

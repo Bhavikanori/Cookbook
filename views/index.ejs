@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CookBook App</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:
+radial-gradient(circle at 25px 25px,#fff5ef 2%,transparent 0),
+radial-gradient(circle at 75px 75px,#fff5ef 2%,transparent 0),
+#fde9dd;
+background-size:100px 100px;
+}
+
+.hero{
+width:100%;
+height:400px;
+background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200')
+center/cover no-repeat;
+}
+
+.container{
+width:90%;
+margin:auto;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-size:55px;
+color:#3d2b1f;
+}
+
+.tagline{
+font-size:20px;
+color:#666;
+margin-top:15px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:#ff8c7a;
+color:white;
+text-decoration:none;
+padding:14px 28px;
+border-radius:10px;
+margin:10px;
+}
+
+.btn:hover{
+background:#ff715c;
+}
+
+.search-box{
+margin-top:30px;
+}
+
+.search-box input{
+width:400px;
+padding:12px;
+border:none;
+border-radius:8px;
+font-size:16px;
+}
+
+.search-box button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#4CAF50;
+color:white;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero"></div>
+
+<div class="container">
+
+<h1>🍲 CookBook App</h1>
+
+<p class="tagline">
+Discover, Share and Explore Delicious Recipes
+</p>
+
+<a href="/add" class="btn">
+➕ Share Recipe
+</a>
+
+<a href="/explore" class="btn">
+🍽 Explore Recipes
+</a>
+
+<div class="search-box">
+
+<form action="/search" method="GET">
+
+<input
+type="text"
+name="q"
+placeholder="Search Recipe..."
+required
+>
+
+<button type="submit">
+Search
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
